@@ -1,0 +1,10 @@
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+
+# Сгенерированные пайплайном файлы (пересоздаются скриптами)
+data/clean_human/
+data/clean_ai/
+data/features.csv
+data/features_summary.csv
