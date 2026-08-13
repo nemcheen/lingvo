@@ -8,3 +8,6 @@ data/clean_human/
 data/clean_ai/
 data/features.csv
 data/features_summary.csv
+
+# Временные файлы блокировки (LibreOffice и т.п.)
+.~lock.*#
